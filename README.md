@@ -1,6 +1,10 @@
 Windows PowerShell Scheduled Toast Notification
 
 # Setup
+Copy Microsoft.PowerShell_profile.ps1 to Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 or run the following to create the file
+```
+if (!(Test-Path -Path $PROFILE)) { New-Item -ItemType File -Path $PROFILE -Force }
+```
 Run Microsoft.PowerShell_profile.ps1 to load these functions into your shell sessions permanently
 ```
 . Microsoft.PowerShell_profile.ps1
