@@ -81,7 +81,7 @@ Retrieves all pending notifications currently queued in Windows for your PowerSh
 
 * **Count how many reminders are currently scheduled:**
   ```powershell
-  (Get-ScheduledToastNotification).Count
+  @(Get-ScheduledToastNotification).Count
   ```
 
 ---
