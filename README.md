@@ -76,7 +76,7 @@ Retrieves all pending notifications currently queued in Windows for your PowerSh
 
 * **Filter for reminders scheduled today:**
   ```powershell
-  Get-ScheduledToastNotification | Where-Object { \$_.DeliveryTime.Date -eq (Get-Date).Date }
+  Get-ScheduledToastNotification | Where-Object { $_.DeliveryTime.Date -eq (Get-Date).Date }
   ```
 
 * **Count how many reminders are currently scheduled:**
